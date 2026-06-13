@@ -1,0 +1,16 @@
+                       precision    recall  f1-score   support
+
+bacterial leaf blight       1.00      1.00      1.00       112
+           brown spot       0.94      0.55      0.70        29
+              healthy       0.98      0.97      0.98       120
+           leaf blast       0.94      0.94      0.94       119
+           leaf scald       1.00      0.97      0.99        74
+    narrow brown spot       0.93      1.00      0.96       102
+           neck blast       1.00      1.00      1.00        61
+           rice hispa       0.97      0.94      0.96        34
+        sheath blight       0.93      1.00      0.96       100
+               tungro       1.00      1.00      1.00        17
+
+             accuracy                           0.96       768
+            macro avg       0.97      0.94      0.95       768
+         weighted avg       0.97      0.96      0.96       768

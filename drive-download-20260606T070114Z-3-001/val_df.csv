@@ -1,0 +1,769 @@
+image_path,label,hash
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (579).jpg,leaf scald,d092ce7add2aec7490cd5dc8e52453a1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (160).jpg,brown spot,91da70103d1591c2378a670859930f25
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1061).jpg,bacterial leaf blight,adf59637a3075e5e8c4c33994b3dee59
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (602).jpg,sheath blight,33d4b9d3c6d03f26eef56c795c48ae62
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (313).jpg,narrow brown spot,7c1404e7c5f12b06ce68bdb2cd6e256b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1418).jpg,healthy,cc97ebbb003f900489ce0ec901d5cf55
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (215).jpg,sheath blight,0344eb568b1cc99ab994a21a9e920d4f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (74).jpg,sheath blight,5b51438f1f13e222de52da4618b0474f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (823).jpg,narrow brown spot,586cc031402d4ace9675b5a013f94d2e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (52).jpg,bacterial leaf blight,56fefc7e2dc78b6dd9901786c107f341
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (779).jpg,leaf blast,71e1c8e24de895dbaff7c0d815d850f8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (594).jpg,leaf scald,6a96425e25a3af44d0e990a98f051eac
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (932).jpg,healthy,b9cd64ee64ede22b83850b695271d03e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1009).jpg,leaf blast,32dc7578135bddf3c486f85c7c72cff8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (235).jpg,narrow brown spot,5f586daa3adc715ea82e488881e965d3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (760).jpg,leaf scald,de3a15dfb9ae07790aed06b138ab3449
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (651).jpg,leaf scald,a124f6f416ff40cf12bd7fe2d1589e6f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (885).jpg,neck blast,027e077257c316c145c9d09eea209eea
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (965).jpg,rice hispa,f522bf18606e786c03262f9dc976d28c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1525).jpg,neck blast,63b8291ffdd64e98e89ba7e2d338be1c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (199).jpg,sheath blight,db0afc50450d415fbd685435cd86fed1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (709).jpg,sheath blight,148cac90169e38d481678c982a2ebca8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (891).jpg,bacterial leaf blight,b610e3aa5b39d5f169adee660c5542bb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (897).jpg,leaf scald,505966368f9de1e51aa5fc61726364fe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (922).jpg,sheath blight,ca1fe2a71985e405dc6d21a9a3cdfe07
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (752).jpg,rice hispa,e8eee25a28fe5dbf60247d6ec4a901a5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (101).jpg,bacterial leaf blight,331167d18156510052e5a36bf258c8ca
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (576).jpg,sheath blight,98a5b2d1e0c9b4fed96a4c8cf7a8a229
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1007).jpg,leaf scald,6e4ddf43c7a49d10e93eb7a10fd16709
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1342).jpg,healthy,3517a18b42aabb9c0adb15c98ccedd93
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (969).jpg,bacterial leaf blight,a042b49ecf80230fb3fe6dc1bd60be0d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (590).jpg,leaf scald,ce8446bc73b811bc2dc21ac6bd8d95d4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1050).jpg,leaf blast,01a617a7ba5ba54eae4435eb94d991db
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (698).jpg,healthy,8a1091ccf9b6524d89e54d08c834d674
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (916).jpg,tungro,1a0a9c35bbc34313d41cdd1f92b6303c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (445).jpg,brown spot,0c27c862ec329b90809df7bbef70ce29
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (737).jpg,rice hispa,25e4a6b01db847b44c0607f6945c97eb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (299).jpg,leaf scald,e6fc97a01d69bd1072b1d4a40ac4666b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (727).jpg,narrow brown spot,3297308217d614c10582087943eb8f8b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1112).jpg,neck blast,20852a285a02e1d476e9d0537644b781
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (704).jpg,rice hispa,dce7a269ba8bf33581ac555f68fc5877
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (681).jpg,healthy,51e260ca67945538ded353c0219d8334
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1113).jpg,bacterial leaf blight,0e4393f4a359523b70488eb0195370f6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (438).jpg,healthy,a0d957dd7ebfcd31323cab8f3edb3558
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (767).jpg,leaf blast,d0b1c65106ebdaaa030a46a285831b2d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (439).jpg,healthy,63f3be5f92b36fb8346a05760b0a6cd7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (850).jpg,bacterial leaf blight,6aacb7688ead4eb4162b5f9df4a4f889
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (219).jpg,narrow brown spot,cc575eb86c3e7712a557f80cc43a4a61
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (942).jpg,leaf blast,ea59a4e9749ee0d2d765126c28662ef1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1180).jpg,healthy,4574f4b46261eeae3c75e3f450931d6c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (876).jpg,leaf scald,8e0878eca84fb36500c091a7e98a5e07
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1029).jpg,leaf blast,bf42f3767ee9eb52c775a26680642a03
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (711).jpg,leaf blast,405372c29b0fa13eff35f7f7661b100b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (799).jpg,bacterial leaf blight,54c99224f5f375e0cd28d749be6ef192
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1058).jpg,neck blast,505b2f2cf47b52881f5226e6f4383224
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (60).jpg,bacterial leaf blight,a0178ad78930196a2d95a31985d3b159
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (732).jpg,sheath blight,1e220cd1e24cc7c172e48fba26d267ef
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (965).jpg,bacterial leaf blight,671731256b214de98b20e3c62549f62f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (591).jpg,sheath blight,d88befd853a06a76a3d108d637bad378
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1022).jpg,neck blast,34647cb2312f1ddb8df151579c3bccaf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (394).jpg,brown spot,04f1af286a380c7f43ce5fb0386a67ba
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (179).jpg,sheath blight,103a3dad42f00557ce89733dde735477
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (679).jpg,sheath blight,bcea6d38257535626a9e3493375c18be
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (577).jpg,sheath blight,53311a62bc12b64a8c6a2bf71a41f814
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (1007).jpg,rice hispa,54ab22941bdaf8c777eb9673f7e4ce0f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (889).jpg,healthy,95c0a98fe6b059872fb63ae0bb2add23
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (117).jpg,narrow brown spot,980bef3b8b255436ee6f0d9395cedec2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (109).jpg,leaf scald,d507fca10202e454dcb79f47aae0dee3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (334).jpg,leaf blast,6657b4c8c5721646d35176f8f8540116
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (258).jpg,brown spot,c45a941305424e1e94bdbff047177bb1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (245).jpg,brown spot,128831978565072e26607f5503f380cc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (59).jpg,bacterial leaf blight,666496f0b3c4dca86ab163bb0c1daf2e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (597).jpg,narrow brown spot,1547622200bd644513351812b2b201d6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (408).jpg,brown spot,6cc3f742d809cc6005248115becb9126
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (605).jpg,leaf blast,cdd11209d03e3c1e99a87c5b7764704f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (490).jpg,leaf blast,dff2f9a5d83203f75f778466d60a29b7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (182).jpg,narrow brown spot,d7177f1369d1f6a58d84fd4cf223ec31
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1104).jpg,narrow brown spot,d3994c5328b7b489eb8292a5fff7ea34
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (698).jpg,bacterial leaf blight,3d71523a7d7e9de17b3820b2e25dd9ce
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (157).jpg,healthy,949d41a7b31be99ce150671c630c9eff
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (545).jpg,leaf blast,ac55a3b8d0807fbb5ed00bf2a16890b2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (975).jpg,leaf scald,2b4788e051c839696ac413638289de9c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (826).jpg,narrow brown spot,52b81050ac0b9cab8acf2f5b86618246
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1539).jpg,neck blast,f90e899ee7767bcbfabd69262436479b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (635).jpg,bacterial leaf blight,f3906674377145b4228b544fd692d2e3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (783).jpg,sheath blight,a117c4fbef000033c89e4191f52f8c6e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (752).jpg,sheath blight,49087d75a6cfa95766b6e1c2206dceb2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (421).jpg,leaf scald,b7cccf8eb23b603a6e4b299717006815
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (775).jpg,rice hispa,d84c3a33102dc4583ebe36e83341fb85
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (367).jpg,healthy,1805a480f325b4953bcb0d10f0a5707a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (400).jpg,narrow brown spot,2f8edf18b40b418a340679278ae8c622
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (924).jpg,bacterial leaf blight,7752c77997a645c8c854076fbbce9824
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (907).jpg,sheath blight,90e9f77a8aca910c1c67999e5162ed0e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1199).jpg,neck blast,c1e7131fed39b04cb85cc888fa1d505d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1466).jpg,neck blast,e460f4d653fd0793443ec25f23e06f5b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (728).jpg,rice hispa,08cf202c84328ed96ae48c49582824ed
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (506).jpg,leaf blast,ed28eb96121f4dea5772c3599df5d4a3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (141).jpg,narrow brown spot,0d2fd09411fccec89efbeffea0360448
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (543).jpg,bacterial leaf blight,e7aaf711c0bc12b0abbc720674edf5ae
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1029).jpg,narrow brown spot,c093d60af6f66df465c5d95d3686a432
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (846).jpg,leaf blast,2101316f74deee4ae85d5f894836f378
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (992).jpg,narrow brown spot,baa39cfb100578946c0fbfc4f6617607
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (559).jpg,leaf scald,a09618fb55a0cd2db095b287b124c994
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (826).jpg,rice hispa,b35dbbdec5c3335ee7faef4eb4f297c3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (796).jpg,leaf blast,f42f8d337843755ea79e5bb679b9ac04
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (643).jpg,narrow brown spot,69d02be53ed2c17a2a58d7f210196469
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (969).jpg,healthy,7b27568bf828da280cd3c78d39cb6136
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1068).jpg,narrow brown spot,5158bd8258bd4ca41a493deb22bec7c4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (215).jpg,healthy,f35adc8a2ca719f6df3a1339400962ee
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (301).jpg,leaf blast,6bd855fb009ccb99f3df8e7aea202a59
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (409).jpg,leaf scald,cdab978cce6cdda6969ea2c837411b80
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1282).jpg,healthy,b515a975aeead085e8c6c8f9525bcd0a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (506).jpg,healthy,b0b330e003487e7581c47203f76899a7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (11).jpg,bacterial leaf blight,15e720222105a155d22b5653c5e2ca3c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (593).jpg,sheath blight,1df203aa09cda851958a96b9bebb68a5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1101).jpg,neck blast,9dcdd2556e1353400c1c00467b00df9c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (128).jpg,leaf scald,385c9b1fb100ac6a81b017eec8198c8b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (848).jpg,sheath blight,0dc56e01a132f9b160024d487ce5c8d5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (898).jpg,narrow brown spot,7b83090d5285b45610ae72e7c1a3c554
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1024).jpg,narrow brown spot,aaaf10fd2f4647691b7ad8932f8d6feb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (584).jpg,leaf blast,953e2c3939e040a2f9de5193bc3bcb3e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (269).jpg,leaf scald,d9efa7302a726c38249b7c69e427a99d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (819).jpg,leaf blast,848a86a22e538f9ad8c24a66e57964d9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (774).jpg,leaf blast,c75487eb4d239105a393ccc0d2ba3432
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1155).jpg,healthy,ec293769cbb958317cae03648e78dac0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (412).jpg,healthy,45da2d39283031454de89d7688208200
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (504).jpg,sheath blight,a14cb6ad8f655a4c6092e4b7017ea574
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1155).jpg,narrow brown spot,504c9a8e1a38733db05f08ac6522a06c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (203).jpg,sheath blight,d66dd80cc03f780da135ca2f25005879
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (495).jpg,brown spot,d492149c92aabba2f9eff909204e79a6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (706).jpg,leaf blast,af896019f3eaad61d1ca1f17015ffbd0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (673).jpg,narrow brown spot,a9cc297d07a7d10e86252884c6d4af27
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (175).jpg,healthy,b7645e70a7287390b9a90cf8748065bb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (659).jpg,sheath blight,0b207de9193d66660baff60d5f30df6b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (843).jpg,narrow brown spot,e45652016255294a8dc9880d2e50bab5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (447).jpg,narrow brown spot,c52d6f3123686297b5dabc99cc1a6763
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (184).jpg,healthy,1f822ee97e6de9b5d98e6c717be57291
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (418).jpg,leaf scald,575c43ea25739309403df463940934e4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (226).jpg,leaf scald,786325666585ff71646697e6615ffaf9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (644).jpg,narrow brown spot,e76f9c8b4814efc81814a329b71f27c9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (734).jpg,leaf scald,8769aa9ab2050b378c61a2d30834bf17
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (103).jpg,bacterial leaf blight,5d69c62e8bdd0a38e5478f78d9c5dc0f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (76).jpg,bacterial leaf blight,e27a41ce96ec3f584bd799cebdb8f29d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (56).jpg,bacterial leaf blight,36ba1f043f75fdf322bacc14864bd712
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1032).jpg,leaf blast,0dcdfbcf2e010642df0edbce577e2e22
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (569).jpg,leaf scald,f866a41b875b4412c8897f846d911841
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1371).jpg,healthy,25339e0be127536775bf702648ec72b2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (988).jpg,healthy,e6183a8dd18635a38871c67a5b5502c3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (616).jpg,bacterial leaf blight,467e10bfc700f74beb5f3bb18512f874
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (944).jpg,rice hispa,065f312ecb3f646c508cfa474df3c0d1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (814).jpg,bacterial leaf blight,3393781e8efa6c1204ccbd31b417f653
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (755).jpg,healthy,2fabf66a838c44aee2e9d66cd866b17d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (959).jpg,tungro,c93e2995734808fa1e4c5204de95b460
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1130).jpg,healthy,4ecd9ca4a66904a048fa1698259c4c77
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1306).jpg,healthy,c7b6f5b463d0923562aed6bfe3887882
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (793).jpg,tungro,e144ba7364348746312625ce9130d43e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1125).jpg,healthy,e03cdabb4af426328131f58783017b80
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (84).jpg,healthy,2e71ce998bd9ba388e9883be80a57cc5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (555).jpg,narrow brown spot,37feefd7aea1ffba4838ad33591406be
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (43).jpg,healthy,505a112d6fb7761e3ef6902fe26d450a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (208).jpg,leaf blast,ecd76a72d33af1b69d1ed2ebb2906ab6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (945).jpg,narrow brown spot,e79f94193af4ac910fd4b88bbeb463e8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (999).jpg,leaf scald,3b23ef5daec09881bcf693063ad2caee
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (884).jpg,sheath blight,d6a612a0e95a1fcb2b95215b26b99c23
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1442).jpg,neck blast,13d7f4c5ea487f13abdf3d5b8c595e77
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (993).jpg,bacterial leaf blight,4e3283c48f433edff7422febf19e66fa
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1004).jpg,leaf scald,296907976d237ee89c034b1e6b00d2f7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (892).jpg,neck blast,8f3d9d0a130893117dfe83f63b9f2a94
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (788).jpg,bacterial leaf blight,bae04e6545aea0c042c2ca4cef773295
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (591).jpg,bacterial leaf blight,8d2ac3c135e57c4350d4fa43036beb7f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (155).jpg,healthy,2a206d914029ed654431c20be6d32753
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (946).jpg,healthy,18ea1e4ecc19999d746b0aa0baa4df56
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1003).jpg,leaf scald,25e8ba99fc408b71a66c3c6dc2d8c11c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (700).jpg,bacterial leaf blight,77180ff5f426221a3749435cc3fddf83
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (924).jpg,leaf scald,7df1d081f70b50c9e014cf91e7084b7b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (16).jpg,bacterial leaf blight,8d757dfaf2be21633e3f29a2be235a17
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1013).jpg,bacterial leaf blight,09ba1fb3abf28a7a90db76beb009fb36
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (374).jpg,narrow brown spot,70dd50e16ddb60551a746d24595313f9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (188).jpg,healthy,9db57a9680c610963cd9cc6879f724a8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (1024).jpg,sheath blight,cf404a3c35a2d64480fb91d8e4708a01
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1256).jpg,healthy,2d5bb1cece87f0a20761f66ec8857475
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (536).jpg,sheath blight,35909007933801138f5fe6d9e08e4a5f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (748).jpg,leaf blast,58cb74b7d0b39ba5beb2ef8e3b842fac
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (367).jpg,leaf blast,7808953cc18d0bf09e4d3b6a6e91bd25
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (321).jpg,leaf scald,fd5100c5d1d727ca8521bd13020981eb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (778).jpg,narrow brown spot,418d79da00ec90cdb6c261f40a0770c0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (215).jpg,leaf blast,10cea929e7c82cc560f20ff561acccd1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (304).jpg,narrow brown spot,99cbb4ec1579f3a82c320aa129b118ab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (825).jpg,leaf blast,0daf3c51347a26531eb8ed54322c8a2d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (912).jpg,narrow brown spot,d5255a02b5ddd462b0ba294c842a0dbb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (978).jpg,bacterial leaf blight,a4016c11a0476ba1618f371c78a38b8d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (348).jpg,leaf scald,999be80c35aeb0f865170960f49fed4d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (900).jpg,leaf blast,19d9b7791d34cf53cba1f1110442f80f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (998).jpg,bacterial leaf blight,728aab36f77d91cb6ec512e19d2e1b82
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (546).jpg,bacterial leaf blight,bf0ce72806eb76c4af7f8c308a5cd1b5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (28).jpg,leaf blast,2a0ff5953469f17a05489d6e32a0bd76
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (102).jpg,leaf scald,a7156445b7423ccc0d9523be7c096800
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (881).jpg,sheath blight,a2051247295af093b198cc6e036c5014
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (273).jpg,leaf blast,6ec6ed16b648caef222c512b1d7237b6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (144).jpg,leaf blast,d9246bb29e58a8f418ee20f6974459de
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (150).jpg,narrow brown spot,684c16d9b60c994b5edd9f8544360d79
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (299).jpg,healthy,7415a05182e2f6b5db2f12a56479f498
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (654).jpg,leaf scald,9bfa758503fc497ec810d935606dd6b4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (913).jpg,sheath blight,09bbb3c1b6852e0e0b4c1a97e5bff26a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (253).jpg,healthy,f12f07c7393873fae4bd4eb0684087c0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (331).jpg,narrow brown spot,464049c262ba2e1ab74e0558675fac00
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1123).jpg,bacterial leaf blight,0d3002ea5fa701ea85ce0f5cbcbfcb47
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (922).jpg,narrow brown spot,5a680ffdbec0a71097c9103fe90953cd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (902).jpg,leaf blast,06bec2c4f03ac3a2e35b09d47f79aeef
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (41).jpg,bacterial leaf blight,7e9c1692560f370683b7c957cea8b49f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1514).jpg,neck blast,fe52fbdcb52dd5cfb03e948928b4c4db
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (668).jpg,narrow brown spot,ef28820940a9ceb5420191ce5e420a66
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1313).jpg,healthy,47a90a7513939fac69655c33e7c651ae
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1032).jpg,narrow brown spot,46bbb79bfe5909c6d7f1472f073de182
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (662).jpg,bacterial leaf blight,752e0dd685347e29a4f6c47e4f788a5e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (826).jpg,sheath blight,409717165efded0ec50b933b39c3078c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (846).jpg,bacterial leaf blight,6aad3fce94ccd5ba3c099c5c5b116825
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (88).jpg,healthy,0936ba5db946c77c97fc1bf97f5cb5c2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1036).jpg,neck blast,59ea2765519453cfdfa87002f290f353
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1121).jpg,neck blast,6364d781edd5155249b3a36f45e71afa
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (266).jpg,leaf blast,90f66bd6309f4fd155c6e8079361766d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1263).jpg,healthy,243147437af5020711b4c27c605cf32f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1378).jpg,healthy,92e60fe683a27306319fe40172a9d3f0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (128).jpg,leaf blast,f86be5d7b9ac0f47e4a6ef8eae1e5096
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (982).jpg,rice hispa,c5d347e5990bacfbfb778aab5243a4c4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (630).jpg,bacterial leaf blight,656fc77f907f644b70dcb894a12d2bba
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1056).jpg,neck blast,cc8d36029aa659d7b416f80aa787cf5c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (910).jpg,sheath blight,2312fd204bb1b280168a83958f0a1210
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (897).jpg,narrow brown spot,70eb7b689e537b92f01679fbb8f9adc1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1452).jpg,neck blast,59fc5b32cab076a3565395434120b592
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (735).jpg,leaf blast,e02ddde76d09c04d802e32b6c56c9e55
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (692).jpg,healthy,c2d428999cd3fdebf1b0febf4e2260eb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (707).jpg,sheath blight,3c13286bfe91f1915dd6824dbd3627a2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (360).jpg,leaf scald,b0373e94bf3283ce19d1afa576370eee
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (741).jpg,leaf blast,6253274c4bca55499b6519748f197faf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (709).jpg,bacterial leaf blight,97a7e0f6d209c42b36aa22fa1e6b9591
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (737).jpg,narrow brown spot,831ef28d9d98995de197f5978cfa868c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (200).jpg,leaf scald,3cb91e44b6a130de1ddb95dc7f449610
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (7).jpg,leaf blast,8ce2d22e7c36b70be7e9f5316ca51955
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1170).jpg,neck blast,8b54799562cbae3a88c9c85663b47685
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (146).jpg,sheath blight,4e40ae6d10de02538768615570c7e9f2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1045).jpg,narrow brown spot,1415d44e1c405b96e7e1a510b6d1d744
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (897).jpg,leaf blast,6d2e132603b3515ebeeb19a5096f7869
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1491).jpg,neck blast,19ad6b04d20c3275fbf59a1626601ef8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (670).jpg,bacterial leaf blight,1d3ff049ac9521e93c1e5af36abd5c03
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (732).jpg,bacterial leaf blight,5ff12ec57ccfd31c1b211af7effa7662
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (926).jpg,bacterial leaf blight,53c3121bf2d43bacab5446c123eb6cfd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (806).jpg,rice hispa,05aa6b4eafd91a208f77e9af73b8e539
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (386).jpg,brown spot,52fcad4114767c9f7ce201101b42145f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (948).jpg,leaf scald,8f5a7493483395c1d843d40e3e8501ae
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (180).jpg,sheath blight,9180ef6391358e6140d6e97f86f59608
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (887).jpg,neck blast,a05824ad0536eeef6976251b68563a4a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (634).jpg,bacterial leaf blight,e54ccbe7e56da947ec16e145a40b976d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (529).jpg,leaf blast,552a02f486f06f5da05fb5b6fdde630e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (485).jpg,brown spot,bae0bed22ae3617622b587ae367be36f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (522).jpg,narrow brown spot,fa889d270686835c002e076ccf03868d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1130).jpg,narrow brown spot,36f68b3af47924077496007eaa8532bc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (733).jpg,bacterial leaf blight,b5d5556e3f1b52248af235548410044b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (182).jpg,leaf scald,cf2b4f26fa7a78c464f7f8cf79639bad
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (80).jpg,bacterial leaf blight,9a240f5ab87beaeb9465497f357ef2a5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1006).jpg,leaf blast,91eef95720d71efcfbe73c8288a758b2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (493).jpg,sheath blight,49ee44aef0edce1ed2fe23f94eea35dc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (837).jpg,sheath blight,cffcdff0da57c9ff68843a033963eec8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (161).jpg,sheath blight,aa36afbcde30397e1c79ac4c5abb2348
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (750).jpg,healthy,ffd16400fef9716b854b0b3b6fa96f85
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (267).jpg,narrow brown spot,d9295124e90d8f79f4ebd1b4e9f1d347
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (209).jpg,narrow brown spot,b75b8ac854bf60ee0ed55fec51816857
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (544).jpg,bacterial leaf blight,a4c178b59827d7e3f5f927a8e05c1277
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (978).jpg,rice hispa,2ce77b7e0cdac442f3728b0e9c2351e5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (416).jpg,leaf scald,5ad60e41f763f16ccd4a012531960d2f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1420).jpg,neck blast,d98b6022e5a60b224535e267649d3a0a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (738).jpg,bacterial leaf blight,417d70b0bda0d7dd69f70c83058d3806
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (122).jpg,bacterial leaf blight,284683292c9c1bcb1d4dcf2af963aba4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (206).jpg,healthy,01e4009aa7266197b32f131e775a1369
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1135).jpg,narrow brown spot,fa46ff0c72fdbc608f13300db7376624
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (666).jpg,sheath blight,306dcf2819a6c32621c4291470764c13
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1091).jpg,bacterial leaf blight,9f2a6a2adf84378ee6d7ba974be844b2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (73).jpg,healthy,7472caf2f6ecf80a25ffbbfbb0b51986
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (362).jpg,brown spot,6e3b8e0a61fb5a38b7b77a11ead3d261
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (885).jpg,bacterial leaf blight,1470c94ba1882d9ceb1e00c8a52f2c75
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1435).jpg,neck blast,15f7c31493ed1e646e99fca9856228fc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (758).jpg,sheath blight,32b959e41cbc43cc5491253e3b662df1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (657).jpg,sheath blight,e395bebad7dabe65a2c2e731bc36361e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (850).jpg,tungro,e1f7e25dc5a502f49b52047159c43b09
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1375).jpg,healthy,7f8d72cb1e8e301a1bac04fc4e5ff4a9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (773).jpg,sheath blight,35205ea27cf7905e335ed75e38ae1aec
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (940).jpg,rice hispa,eeb9e1b0c3a51aa30ea09a22490d812e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (966).jpg,bacterial leaf blight,fafe1c376ab0314cb215a2fd61c3cb81
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1506).jpg,neck blast,b6ec63ed5945170811bcc7eb00bb590a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (871).jpg,narrow brown spot,e1b1934d43d49cd21472e1697cb84e90
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (628).jpg,brown spot,f3c03ce241e76ba416ff475ea8d35886
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (863).jpg,neck blast,9e12d8e9a5243dc15317bf609ba2a6b5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (448).jpg,healthy,2547c3ad389d4c9039fd56f78d1bda70
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (608).jpg,leaf blast,60714e9504f2307ee4729c59eff664a7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1003).jpg,healthy,83bc96078966e4423898785039efe512
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1017).jpg,leaf blast,fcf5976d151b5a02a7684c8c4ab1d936
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1169).jpg,neck blast,2d2d3e101092c213c52c5c414ff66996
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1258).jpg,healthy,c474b2c54a8a6e948cbe56d41ed0ad08
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (197).jpg,narrow brown spot,b869e6d75d042a9a3abd8a3870950e2b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (638).jpg,sheath blight,0b35c2ed880a85090510c9d91858cc0a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1014).jpg,healthy,675b2f26b34ecf86510f18f009efc2d8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (183).jpg,leaf blast,af26f2e060ba62c24dde618de5c648be
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (989).jpg,healthy,4d2b8d52bde0a1cde8ea21ecbabbb284
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (649).jpg,brown spot,d7632b2a84b6a35b862be56dfa28dc08
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (683).jpg,leaf blast,7f82a7bb588bd4150e787fd548c2a9fe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (446).jpg,leaf blast,e7d10fc81e249f2d30827a56dc0e7a0f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (211).jpg,sheath blight,a2a3fe3ff54eb068586b5a5e9f5a2c64
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1114).jpg,narrow brown spot,85ef08c3181c04ec1a048e472503c643
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (40).jpg,healthy,0cbc433fccdcdd162ada06c686b4220b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (777).jpg,rice hispa,571c12398de3c6fea28c33912c954375
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (158).jpg,narrow brown spot,23d2756f3f3753830f590f2795ba9013
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (600).jpg,narrow brown spot,96e04c78248a0ce0e3f7d292711226bc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1159).jpg,healthy,fc808dd15814f1eb3ce4f5bf5b1f2051
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (495).jpg,healthy,01f43f91622b65395d71be15f48c22ce
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (733).jpg,sheath blight,7da210adeaef40b8d3be4b7e42cab650
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1300).jpg,healthy,b85e215e20226178d446de6cd48834a0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1060).jpg,healthy,b901df73b2fec35e567e580ab0401588
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (995).jpg,leaf scald,29c5f48b6e1681b9b98ad8efb7b1fdd3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (242).jpg,sheath blight,17be84c635de29bf3175111201a4b6a9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (532).jpg,leaf blast,81de5e6f7559753245b390362df2cb98
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1018).jpg,neck blast,b4dd4fdf563a296a74ef6519c1dc0ffb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (881).jpg,narrow brown spot,c1b6614e90006684a92ffbb193a99d16
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (877).jpg,leaf scald,6f7735a8a8e0e5e8d50cbe6a48270b9a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (730).jpg,sheath blight,98c1d1ae080924d760b61373e7e43ae0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (269).jpg,leaf blast,371d38477fa3789957ae3a1cff40c0db
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (583).jpg,narrow brown spot,43dcbfb2ed2e7e2e364ce39e132a6eac
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (73).jpg,bacterial leaf blight,b94145ed1489efd1f9405165e3e2c4f5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1569).jpg,neck blast,0cd54f597f2b62d6d947cda9fc2c1a74
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (593).jpg,healthy,e4cf4baf8e66a5842c5298dab540bdd6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (501).jpg,leaf scald,af3f989f910f77dc2048da91799e5f3b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (508).jpg,bacterial leaf blight,15ee611ad6b7b923a5e22b8cb210e5d8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1184).jpg,neck blast,9e59e72a682c64939a3a904e4b9bfb4a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (691).jpg,sheath blight,432a49dc2ae123aa50f09081875f6013
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (799).jpg,healthy,8f919a1e4e9f3342075c67d0eb6ab346
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1100).jpg,neck blast,588197430d18a9566563f1e55ece4d76
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1151).jpg,healthy,fe602e3ffd3696af5cf8527acc9208e6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (814).jpg,sheath blight,695b2f5d3d2752df28c71c083ddba733
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (340).jpg,brown spot,391b33a2b603e69a6511b27b2bfd70fc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (987).jpg,leaf blast,5bc436070caa816dc6567845d588fc56
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (136).jpg,narrow brown spot,b51d843b024216a38ae831b542f5dd2b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (963).jpg,leaf blast,fd038c4cecc891e5fcbbdb1708831eb2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (918).jpg,bacterial leaf blight,73b2459141b81e22d538725b6fc6f18a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (207).jpg,healthy,bc29164493d62e722d448628e64cbd45
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1122).jpg,narrow brown spot,b8aa038bd73e5554ee7708b169df5400
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (910).jpg,leaf blast,d2eefb304e2d6ba400c5864a18392c68
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (589).jpg,sheath blight,de61ded89d226c3374c25bb2fa097edd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1429).jpg,neck blast,c755a13cae4e17eaad526306b5d73f44
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (632).jpg,leaf scald,dbd5c082af386efc3903e58768e252c0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (742).jpg,leaf blast,a679c911985ff37ad7b7297e2239b6a1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (4).jpg,leaf scald,a11d85ce5b44b8e4a2f3a0755144a827
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1082).jpg,bacterial leaf blight,f1ffec0cf021a83c6b5cbba711d6ec11
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1483).jpg,neck blast,2c6cbee7999fb5f47ffb2d1c988fe9e9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (687).jpg,brown spot,e17f74fdeece67ba08e9641d2393b412
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (794).jpg,sheath blight,74d5f10c611728443ef5f12e889c0ce7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (787).jpg,bacterial leaf blight,e348e5be40d62c64a410efcf39b076ca
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (154).jpg,leaf blast,60ce74e5df6150f2ce221439c86bac37
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1464).jpg,neck blast,6e15b7793544af7523492487959dd916
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (178).jpg,narrow brown spot,d7f727871ff5d7ec09dff54649163afe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1290).jpg,healthy,c264785a052275d163ebf0f7a96431ee
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (522).jpg,sheath blight,2af91a604bfad19b0e943956a5b4bbf4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (713).jpg,healthy,be5f1b3e7fefa1a34cc6a238f8c65a64
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (819).jpg,rice hispa,7afce8fd485cbc0633ef83307627a2e0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (210).jpg,leaf scald,65c8db910e07c5b43624e9abb7424da9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (610).jpg,bacterial leaf blight,de910a121a8b36d11d0444446ae71e0d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (869).jpg,sheath blight,437090b0ef84e657a1de282014456d5a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (277).jpg,sheath blight,064655560ce7686660077ca6689b76c6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (798).jpg,rice hispa,0db7f8480a7ed1cfce193cd39750e423
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (537).jpg,leaf scald,cb87a02321aa3c0daca90ee1739c8f79
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (1013).jpg,sheath blight,04a7e4b7cc63b78a08b3d070d8786f9a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1152).jpg,neck blast,5cd28f2d7173ebe0bf9f761e6b37c812
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (7).jpg,healthy,be0d194d21f8b1f2988248b904ecd26e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (646).jpg,narrow brown spot,4644fc3d936d5770c47f49cc4bb10846
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (534).jpg,narrow brown spot,3b4c0a822a16d17cf040ba41534ba6af
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (271).jpg,sheath blight,1a904487a24a1c3be8e29cf18713feb9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (714).jpg,narrow brown spot,b3bfce8fff5cea885090b70c5adbc9c8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (834).jpg,narrow brown spot,4da3fc8af557e6d88eab8dca6c64aacf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (66).jpg,leaf blast,e93d149bde93cc2949db2142ca45a3cc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (367).jpg,leaf scald,124bc61d020c6cb5510cce9b64b5e309
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (746).jpg,narrow brown spot,a9ee11e7513d4840c5428555a48dbd1a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (645).jpg,narrow brown spot,f828d526f2410df9285a12ea2dfb1b92
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (746).jpg,leaf blast,41364372403ec9f545efb16df8864652
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1075).jpg,narrow brown spot,02839644d1b598a3f135081fcfddbe58
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (648).jpg,leaf blast,ceec07cd87db3c0b862c56b084a04507
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (383).jpg,narrow brown spot,caf9d2ed145c075581262b14d6aa21bd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (492).jpg,healthy,8e24048a69141c289909287c6772992e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (974).jpg,bacterial leaf blight,35b46b1a0a41c633206b1e8b141c47bc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (764).jpg,bacterial leaf blight,0e027d531b96c5ace6f8df98fabb3c44
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (155).jpg,leaf blast,2e5d91697422a25aa976ba2d97b4bd71
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (394).jpg,leaf blast,33bd5f044ff1c2543ccb21b09d826a88
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (634).jpg,narrow brown spot,7847388bd125cc90ca82bc9d5de0dc2c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (875).jpg,neck blast,cb5aa7d7013670d02f6a6551ca12edd4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (65).jpg,sheath blight,9915509c18a9bdb5ecd92b55c4c5aff1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (540).jpg,bacterial leaf blight,3781c9a26199eb9a0306e86950996f67
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (759).jpg,healthy,7619ebb6053b43cbd28981aefc92d30a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (238).jpg,leaf scald,af1ff9decf9f283f400adc047918b0b6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (969).jpg,leaf blast,774ee22ae3e4d090b66e3ba8cc66867e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (376).jpg,brown spot,693f110c585e0c404b366ff05e33f35e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1264).jpg,healthy,625862d44300dcdc752098417a214b76
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1000).jpg,healthy,84aed87bc11994773cf42eb44a7f4a58
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (691).jpg,leaf blast,26f0746d086b768de0aaeaa39dbd14f6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (577).jpg,leaf scald,c88146683c7417851e21bf266976f9e4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (219).jpg,sheath blight,150f50296c78aa5acfeb817c5ad4a542
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (891).jpg,narrow brown spot,542a4c78ac7861a01bf76d711df803d5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (1144).jpg,rice hispa,6f0c1351600c5695fec94d190fda4cf8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (432).jpg,bacterial leaf blight,bd2bc62dc3d197668d5e27adff3e151b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (24).jpg,healthy,fac78a0a135e0eb1c27219e5705173ef
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (961).jpg,leaf blast,95f553ba42eb4fba209a1ebcf7e7819d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1095).jpg,narrow brown spot,336b10712b27e35491e5934c75c13ef1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1417).jpg,healthy,eea548626643d4ce4b511a11680e5a31
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (756).jpg,bacterial leaf blight,9b9fd1da2438c96c5f53b6c0c06196f6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (626).jpg,bacterial leaf blight,c5017fb217f336ad067a1217c3c5fa7b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1387).jpg,healthy,187084b4467111d36487ca78b3fada56
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (759).jpg,bacterial leaf blight,2a99a137d79b6960cbd1e4128b3997e0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (781).jpg,healthy,256d36cc7db773c38a5f8162e079e70b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (820).jpg,sheath blight,7c4d642e194ac39ea1532c64212f0195
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (947).jpg,tungro,e4784b3e4311a3fc182834e630d276bd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1024).jpg,leaf blast,f8e0296e2025dc1b8f0350f034754d69
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1255).jpg,healthy,0eac21520c687c6bc010fa9acc566a7c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (789).jpg,bacterial leaf blight,0d2202d93beb32bc9092f61718575b63
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (761).jpg,leaf blast,b774a32e59642c4517665d589d17dc88
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (338).jpg,leaf scald,c4b162d6adff37a417fa18e757626ebb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (335).jpg,bacterial leaf blight,931caab4f327de86266ab26bf69d5abe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (746).jpg,healthy,fb4b664d82a5f184850c4270c1d64525
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1260).jpg,healthy,2fd939849449250ef80ded6a32f55123
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (882).jpg,leaf blast,c13b1db136451e265cf3d812b7ca2894
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (707).jpg,narrow brown spot,c7b62ee68e1111fff914fac99fd74be2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (270).jpg,sheath blight,57d2809ab7c92bd3a354dfab90bae517
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (917).jpg,leaf scald,4cb310a81b387ef24ccba414760db075
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (235).jpg,sheath blight,a39ecd64c991328022ec145f2408b104
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (69).jpg,healthy,7230c24671dfcaf3fb146497a149e061
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (12).jpg,bacterial leaf blight,ec1378400158e5bd110256c43efe12a2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (835).jpg,bacterial leaf blight,446ec2c9a035b4bab9aa91e1db825ae7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1414).jpg,neck blast,b852c358bfe72fad92194ebbf8239c1d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1410).jpg,healthy,c9b686e347e327a3475031a81c453ab7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (709).jpg,rice hispa,4ea44a8e4607c0a41d2f14c0aac2dde9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (89).jpg,brown spot,68c87c6d3bd0c21c1fd11de6c717816e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (156).jpg,bacterial leaf blight,44d33fbaa198cea551f503000cc77cab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (449).jpg,leaf blast,6c80cbafeec2750876d7c6ea726821c8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (954).jpg,leaf blast,e6002bec41aeefbf133adf243f8aad66
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (915).jpg,leaf blast,57b0be218f01555021741bdbe9db631c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (969).jpg,rice hispa,2775bc945ed83f745c5a40a823ead222
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1172).jpg,healthy,a67c66b97e7ae48ec91f374e6ca8b9aa
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (682).jpg,healthy,447bac3647b2847b9ecea6151ac29048
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1085).jpg,leaf scald,d1da2383aa1a3e46eb2ab81c9ccdc7b1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (466).jpg,sheath blight,803ba32e815cab1d507d836e0c1a7513
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (190).jpg,leaf blast,31a06bf762725fd5cccc4a0e439862b2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (518).jpg,leaf blast,d20951a1dafb15d7ae70e2ed7c75dfe6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (211).jpg,leaf blast,0646e591de27db2a1271dbfd89b370a3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1275).jpg,healthy,d8ecce076e0c1d4dffa12a25438b8634
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (853).jpg,tungro,a4cbc37a69b042c355845d9a9350083c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (682).jpg,brown spot,9da8c432747ccc7b2a95c2f5417914ed
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (283).jpg,healthy,9a99802a5b34f62f1df0d6cbfe920266
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (52).jpg,narrow brown spot,fa93a04eee3cd2a92793fad8c273e829
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (992).jpg,healthy,f5a0d794f79ac80f06585a4b7b14bc63
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (933).jpg,sheath blight,9307339cd7b897f5a6d90c2ad6d7d920
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (86).jpg,healthy,5479cbdda9eadbd87df30b7f76500e9b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (747).jpg,bacterial leaf blight,dff0693cbf53d5a30bdc26850e25909e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (894).jpg,sheath blight,09ab78ec175a52ce801c8871a9bb4926
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (186).jpg,narrow brown spot,51a4c47a4603b467d9163a0b3b5e6e23
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (903).jpg,tungro,d072d7ba21ce45510fa32684b6779f30
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (778).jpg,tungro,133f767b36d9e4787b7eb3054df12e1a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (669).jpg,bacterial leaf blight,ef7e3e2e5b395e2f319fd2951769f38b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1194).jpg,neck blast,e7dc2e5fe0c4a005139c308d5730314a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (784).jpg,rice hispa,4e5f5fd579c250aa63018a7e978973a6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (831).jpg,bacterial leaf blight,ecec25773ca65b51bfdf81d6d0b12d2a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (964).jpg,bacterial leaf blight,66c41819d9c1b28051aca828a91c71dd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (685).jpg,narrow brown spot,5a8272112f72332d1ff6252a50ef3134
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1119).jpg,narrow brown spot,9fb701ef842236be98ca0f73ecde26e6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (697).jpg,bacterial leaf blight,f55e40576abbe79ca002bf7a999ec739
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1039).jpg,leaf blast,ce3b8a8538c90d903fcdf51bcb666dda
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (282).jpg,healthy,cb366c59733abcc7c374d2d750ff0268
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (412).jpg,leaf blast,e3c50e7fe0414908c6d6da889384762f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (668).jpg,brown spot,3800cd8889d61764b0beb64711d54367
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (210).jpg,sheath blight,f817f6c6d933d17fc10a3f24d66179f1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (259).jpg,narrow brown spot,68a004f22c59af0d1dc00082c1497083
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (767).jpg,leaf scald,b16e59e52910649d6b4dd33e4d710b00
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1476).jpg,neck blast,43ef34546203a743f29c955c8a1659f1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (652).jpg,leaf blast,2ba39b1a48514e4402b87e412b5904cb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (433).jpg,narrow brown spot,4f4cc2c0605454d8dacdf0555cc2c54e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (696).jpg,leaf scald,e3f51831c243ad7f745382cda702b366
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (925).jpg,sheath blight,a27e69bc65eda5bccfacdb2dcb921dfc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1069).jpg,neck blast,d2325b23a83ff0b804e68746959bc85c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (489).jpg,narrow brown spot,34726252285dbfc6650bf2d9fa58369b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1444).jpg,neck blast,beed7bcdbaede9b8bb4c2ff9b14cf7c6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (683).jpg,leaf scald,a41ce7fa18f555f43ddf988d78513c85
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (170).jpg,sheath blight,6be7841c1e2d9254eca2efdba47914aa
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1102).jpg,bacterial leaf blight,e30a5c509591b2a0d68cdf6cbc08cf31
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (162).jpg,sheath blight,c97fa17e11ae2838447885cf7b2ed5c5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (675).jpg,sheath blight,81a8b652f56670773f9c2e74ac5fbf6c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (871)(1).jpg,sheath blight,252860caad7ce603271aaac1a15da25d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (814).jpg,leaf blast,ef85e82af568351def198517036eb23e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (75).jpg,healthy,e24763ae76ae4cfd0edf0c0bdb8ca7b4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (895).jpg,sheath blight,d56ce51917d71b96f876e493c28e39c0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (978).jpg,leaf blast,bb10e3adc0cfab3969fd357fca9b7fc7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (685).jpg,healthy,53f1f5cfa54a8e329f95084ccd86b3cb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (268).jpg,leaf blast,80d476776c5a2807dfe4bb88bc9f9071
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (855).jpg,bacterial leaf blight,9a0aa57a8ce266f7884c6a9847a7163d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (891).jpg,leaf scald,6818be0244a8cfbb1345715bc80bcc8c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (939).jpg,rice hispa,e4bdef487332aaa493b2871e2ac8c376
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (218).jpg,leaf blast,a77d4d10347ed4f2a79ae67b2c54e7fe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (991).jpg,bacterial leaf blight,5b96c4b7e0aa8b1c30e564ad351e8ccc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (692).jpg,sheath blight,705661f0439494b237ca6a19c9908f3b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (89).jpg,bacterial leaf blight,9ad8e4be23659d5bc3cd0f5e992cef7b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (644).jpg,leaf scald,736383d62afce0030425832617d0e293
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (560).jpg,brown spot,3bbd7459dceca0c33170bfe8369f5131
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (393).jpg,leaf scald,825be4d5e9dda5781406609aced515fb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (240).jpg,leaf blast,e41aa0c10168235971aa08b97e45f4a2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (760).jpg,rice hispa,91700cb277417c0987cc0f59b6aaa756
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (1006).jpg,rice hispa,df355ef8c04fada9cbad29e109e666cc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1007).jpg,leaf blast,a840902df3087306d3fc83b59102b35f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (941).jpg,leaf scald,8f727a64fa1e0eacd30937bdc29df901
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (625).jpg,leaf blast,2f5f2f7f8fe91c15a510e600791c84a9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (154).jpg,bacterial leaf blight,b7afa3995aafbd3f46ac476de74136a6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (116).jpg,healthy,4367358bfb5ab3cc91ae0ffc796492b6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (190).jpg,brown spot,9488c876d3718158580ed0c164901281
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (913).jpg,bacterial leaf blight,4be238bbd0e84779e2e9f58b4c252f47
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (467).jpg,sheath blight,7a7ba47b3269f8e4ceda6a90dddd0cab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (729).jpg,healthy,1cd7b174c964e9c421d0572c45e6ef0e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (614).jpg,bacterial leaf blight,07f6aa9d0f1891e7dc2db86ba1fcefe6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (694).jpg,brown spot,289404f34531bd1e98c3bfd918729cca
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1140).jpg,healthy,c32978f0c2f4bbdf6aa74175c9e06b08
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (971).jpg,bacterial leaf blight,1358ef93e456955ff9261d32ca937776
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (763).jpg,rice hispa,2427b2195e85736c62e3e85fade8a82d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (737).jpg,sheath blight,514e06453d87e87048dad440c8a07b94
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (594).jpg,bacterial leaf blight,317f57b428cfd98ab757a44a96c1c3fe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (809).jpg,tungro,3c63d8982a3301c10a98a492e19f9543
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (683).jpg,sheath blight,19df34dd92ef68fd2a9e5e4dbcf927b2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (966).jpg,rice hispa,d1f7a83079b64ad8494c599db67bf3b9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (957).jpg,rice hispa,c86e86943e580c44d8dc69a66a0286c5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (159).jpg,bacterial leaf blight,ad6d29d514aac49763fa4fb2998e05e7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (966).jpg,healthy,9263e9bc98bf43c5f8e3dab25d756091
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1038).jpg,leaf scald,2cf67a5dd3565af6feabafda213b962d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (525).jpg,leaf scald,88cc8815ca221cb39a1c8b43d7b0f910
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (550).jpg,bacterial leaf blight,68601d49f4734c09c2f4f5c873cdfee9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (186).jpg,sheath blight,fa75f503633d5dbd2d5a2191b009bb8c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (917).jpg,tungro,239d821df7c1dfd0bc9d773469d11cf6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (42).jpg,healthy,5e3e09666ec4ad8c188a39e1cf48962f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (793).jpg,narrow brown spot,73018aca1b7a763825320a1e97ca1698
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (542).jpg,sheath blight,fe7b57c23bbf56696a17bb10aeb3214e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (743).jpg,leaf blast,16aa8a82f845d9fc26517a48205bbc87
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (541).jpg,leaf blast,05827c48aa9ebc057b64bd749b2cbe15
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (101).jpg,leaf blast,05e51a9f10d6ed480d879bb90a1d148f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (804).jpg,bacterial leaf blight,9031202d0598428b3ece90821d6bb42b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (796).jpg,bacterial leaf blight,ab3142399ef7f499872cb35622e2bfce
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (143).jpg,sheath blight,2c94bfc67f736c2c3166b8c16aced8fb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (882).jpg,tungro,e0d05281f06ea92e91936c99f626674e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (888).jpg,leaf scald,f7bd3d48c8babb406f557b91ff2c2be4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (454).jpg,brown spot,90f8d2ea4dc16bb853f6dce69fcc9778
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (905).jpg,narrow brown spot,5e5d799146f166280dcd1b3d9d6eb5b7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (961).jpg,tungro,886e3b62ff48f7aa424fb5525d5cafd3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (583).jpg,healthy,fd3295e97d93f9fdafa7392cd0821fb0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (393).jpg,leaf blast,ccda66edfe7f6a0e253b8eed700ea916
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (713).jpg,sheath blight,0b764aa16e137f70bd81390e2c3437d0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1193).jpg,healthy,20682e1a73a259442c44ab6ce2083edc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (780).jpg,tungro,716148156f8b390671e09757b1dba596
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1422).jpg,neck blast,c7d2002ef31c14b4676621c5abb65f60
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (53).jpg,leaf blast,2cfba49d3fbc9cc486133b569db377f1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (274).jpg,narrow brown spot,8c2e518d39b0f3a3caa29a064669f2ce
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (92).jpg,sheath blight,254462351af6988302d5d8f41f426692
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1531).jpg,neck blast,ea04fc553cc75edb8195df79d6aedaa1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1007).jpg,healthy,6b59d46288590d454e9af4926f14346d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (754).jpg,bacterial leaf blight,b1fff03da1fe1653affa10d5331d6134
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (842).jpg,narrow brown spot,14be66f39bcc42769f7c526b4d28acde
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (327).jpg,leaf blast,84cf9db9953fbbbbc5697a84a1863ebf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1530).jpg,neck blast,994b0ab17a94b9cb5a208f2b60ae93ab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (25).jpg,bacterial leaf blight,723641d523ef61c74da25a202fb80afd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1139).jpg,neck blast,b1f4f185b5e0612108a1c26b1767c955
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (200).jpg,healthy,9804529418eb23227966e22bfbcd6d27
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (996).jpg,narrow brown spot,7e93ace577568f63f0adc6c8ac7c1526
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1085).jpg,neck blast,632408e5e78caff7144ecac13817332c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (993).jpg,rice hispa,3f50cd7194b8f4a27947f183442f80fe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1016).jpg,healthy,d5039c57bc7c1869f969799caa78a607
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (849).jpg,healthy,d6f40899816764bb2d05edb442624ff7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (970).jpg,narrow brown spot,2f1415c4f4a9f26dd5eac890392cc398
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (815).jpg,sheath blight,87554a74b98acaa842dc99eef9210fd1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (55).jpg,healthy,e7d9945c2a1c6186ee917801c3b8599a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (968).jpg,narrow brown spot,b8f8a5fd322f535f29e71cbb36a9d419
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (411).jpg,leaf scald,af32db401447f551fcbe49029bfbb910
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (547).jpg,leaf scald,df296da0223f5dd00ecc001831ec4e3e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1461).jpg,neck blast,777f30dee9450e31e6b6b8d7908199dc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (934).jpg,leaf blast,e773142a6142ad76bd8197cc65380c55
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (943).jpg,bacterial leaf blight,3f25ee9e5c111e2a54b095ccc6f2b632
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (919).jpg,tungro,a8b5e7ed34bf4e166fd110bf425d8c46
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (865).jpg,leaf scald,4e8d269a7a116e65abfaa38f0a920234
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1090).jpg,narrow brown spot,f19a99f14dc52f346d65f3866d63622d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (853).jpg,neck blast,796ce251086dd57384891569fadec779
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (573).jpg,sheath blight,92fbf5bac61c825e20818d45692045b9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (879).jpg,bacterial leaf blight,ee15bed306f53fd66f56a91d0d0dafdd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (215).jpg,brown spot,24ddb0dc7b97481604a6f5daa3c0db60
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (119).jpg,bacterial leaf blight,72817d8ed72228df5e1f22ecc605ee81
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (804).jpg,healthy,6f5d19c1d56bf6fd5de3bca7f557c5d6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (508).jpg,leaf blast,20e33fb5c8cbd5e91c8abbc735c7f279
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (655).jpg,bacterial leaf blight,cf5bb722da6344d12608824004d43bbf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (365).jpg,narrow brown spot,041609684204929813421cf483e345cf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (771).jpg,leaf scald,6bc9c4d65ce58f935a4a64482f5d187e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (888).jpg,sheath blight,9d2ecfa435b024e0faa843057cdfa0e8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (7).jpg,narrow brown spot,ed1605e56c35ee6e1780e01e117363e7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1494).jpg,neck blast,48cc38b4e317967996d15c2ba173d3b4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (749).jpg,leaf scald,18fd6ac553150edee5a5d35d4097e7d6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (228).jpg,narrow brown spot,a6158ffd7023304a7fc82512a9613058
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (486).jpg,narrow brown spot,0d98c1b3a22c1645e8caf28424d430d0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1038).jpg,neck blast,8b5fafc64b2106236d34d7f94a4b8f8c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (697).jpg,narrow brown spot,019d83701f82b37af031a20f8a5d50c5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (659).jpg,bacterial leaf blight,0855bd394c5f76d064347284f436db48
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (898).jpg,bacterial leaf blight,2a73180efe0009725dff95c48bc3808e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (923).jpg,bacterial leaf blight,0aee368f01472000b192ace1886d0e12
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (463).jpg,sheath blight,7b7ddcbbff2d43edb89ac334eb2a763e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (610).jpg,narrow brown spot,ba71c18f461d7231e8809f742fdd669c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (536).jpg,leaf scald,365fdcd93a175ad6a9f374f5098f44c1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (433).jpg,healthy,ec7073329742990d3989fd180a964419
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (1046).jpg,leaf blast,16caebcca93deca640052b230a683bde
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (220).jpg,leaf blast,86b8c5b71591a536197734b8220d7dec
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (457).jpg,leaf blast,434a3ddabbe4aa844cdad0ba182c9fad
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1273).jpg,healthy,fd6e79af90cbaf73a5044601d8e3c92d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (494).jpg,sheath blight,b5dd4aaaba7f62cc19612a375ec356d6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (763).jpg,narrow brown spot,1856559d446397995a2308bf55dffb7c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (705).jpg,bacterial leaf blight,9504ade4aa305b22f5d7cc291a72df41
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1010).jpg,leaf scald,360268f2e3241c976d8d660a07540df4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (946).jpg,rice hispa,5a69b2eca46eaed08359021cf38d999b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (776).jpg,rice hispa,99f9c3d9f54e15829a5ddb032a46d237
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (931).jpg,healthy,dbcfd0b447b0f520674cf066e2e81ac1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (941).jpg,leaf blast,07e3d59146e01a8f6de89c15edb47b61
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (92).jpg,healthy,45c4b3b3ac55d946de0b0f980bf68bbe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (543).jpg,narrow brown spot,95e56552ecc9c1cb667057207971cb47
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1146).jpg,healthy,f7a7166c886dc528e2eb9b050df227bd
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (299).jpg,leaf blast,fa75c9b114fdce8af5fc7467587b7f77
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (642).jpg,sheath blight,d0681d3eb80598034fe95a813cdd3c23
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (300).jpg,healthy,abae6336cec19999fdfa75e1e5733b6a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (242).jpg,leaf blast,1ffdc7843481d73937be535142335ee3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1438).jpg,neck blast,ae3d7c7bcad703d76001866370048a4b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (241).jpg,leaf scald,5be6c8746ab6c892814eaca3cb4f9559
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (823).jpg,rice hispa,8b655706b7e2e62874d227971e37920e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (779).jpg,rice hispa,02cdc4801830b4f97929ae50e7dabc1e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1424).jpg,neck blast,ac2a007cbdce0c4f757212478db0de0d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (70).jpg,narrow brown spot,f85f04b685c3c1bbb9bb401affb793e1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (581).jpg,leaf scald,8dd8afe6c575a6e3621a9fb1efba5711
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1134).jpg,narrow brown spot,e6565314829ab4c04bf36ef47916b854
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (437).jpg,leaf blast,609afcf39efa9571503c24e95bd987ae
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (690).jpg,leaf blast,a13097b24d41defec27a38575adccce5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (781).jpg,leaf scald,d9a8730a5176674b7897726908342281
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1191).jpg,healthy,57e4097d6929839190e68a208f95c15c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (937).jpg,leaf blast,132bba612b996a59f4d6963c36de1adf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (704).jpg,bacterial leaf blight,fa06c46fca2ab193ae0988f2fd9fb3f3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1168).jpg,healthy,9dff93a51c87956eb7e82498551ded9c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (126).jpg,brown spot,fe1340410e1e0e5c9c79d363780792a4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (954).jpg,bacterial leaf blight,75e2e904970e0b0407c3fb761eb91315
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1142).jpg,narrow brown spot,b516a783869a005b64d83dc51c3b5315
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (775).jpg,sheath blight,e6f4a7d74790fabc2ca70a907f1dbbd5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (537).jpg,leaf blast,7f568407ca9a989d58212ba765618dc4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (636).jpg,narrow brown spot,fc80ba0c79416150a767b08a7c4aa267
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1010).jpg,neck blast,2a8489727c28b939397befa1191c3eb1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (914).jpg,healthy,801268ad08700bd48027794cac4c3a6f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (177).jpg,sheath blight,64a114c16e06e951b59874fb96bce19d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (121).jpg,bacterial leaf blight,018d4c334f7b256a27d90b8167c7fd13
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (63).jpg,narrow brown spot,1e486e3f306fddc49a617fd8d539ca4f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (966).jpg,leaf scald,82c5bac1012c52b1894f90b8f3da446e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (843).jpg,sheath blight,33a62d07328c78566887cd47915b44b5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (453).jpg,leaf scald,ce09ba55853c2845a8dfca5e97c26eac
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (1026).jpg,leaf scald,17d1fefd8891e53dd9f1877a5696425c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (444).jpg,narrow brown spot,59fd7013061d3e01242908d6b5df6cab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (921).jpg,bacterial leaf blight,3306cbb2ad491d0cc73b71c656723e02
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (899).jpg,sheath blight,99a09e37f02a54bdbf51ea5ea5debfe2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (163).jpg,brown spot,6852c092abddf0f7dda7a2cb5c7a81b1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1085).jpg,bacterial leaf blight,c2cb8a6037bca9d6274fc1b853ada3e7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (983).jpg,leaf scald,415d72cacd141d9d6202880f8bddefa8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (209).jpg,healthy,4700a7b7fa407c934fe91e7bc3eec9fa
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (790).jpg,leaf blast,7f6f526fe686acb794a81646bc701a0d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (803).jpg,tungro,272960b5795ddb3fbd512288736b4ac3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (248).jpg,leaf blast,0182ac98c4a217e8fec8c894865355c4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1520).jpg,neck blast,5bbb599f861029177d70b5f74eb6b69b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (590).jpg,leaf blast,08967644b93a38f78b28224e1651b0ac
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (59).jpg,sheath blight,abf40fb2ea0eebf849e09f44a3e59dca
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (785).jpg,tungro,f9826fe63d90b5118fad2bd9a0f4d35d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (143).jpg,leaf blast,deebfe7513e0774d99e0d38545ff6140
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (834).jpg,bacterial leaf blight,3a6027b17b277afde17dd2248a3ba3bb
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (978).jpg,healthy,96a6cccd2ec2b0878ced04dab5c03f2f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (585).jpg,leaf blast,fb77bb398b983e2b38809a39c277b385
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (118).jpg,healthy,dc8aba8e629bf86a7edd9b9285e8b818
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (1011).jpg,sheath blight,f5849ae22f1bcfc04229332742bc49d1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (682).jpg,leaf blast,3d1130313e5a8bb1e6bcdd6e5fc30dc9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (133).jpg,leaf blast,404bfc7f6707f24c277600872580783c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (512).jpg,sheath blight,3741477610cf0c8cca6c061ccabc2c24
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (817).jpg,sheath blight,0b05e9008f33424184815377967f50c4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1109).jpg,neck blast,842245acf565a91836580403ff49017b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (605).jpg,sheath blight,9e95c8eb8a75ca258a6ee502989c4c81
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (402).jpg,brown spot,1df2d1eabb66dbf65903d06f4b99b88d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (599).jpg,leaf blast,01db986403406eda9ca60b44ec600fab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (447).jpg,leaf blast,b00e698214dcf7fd32893220f1eddaa0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (738)(1).jpg,healthy,b7f59023d40a9bfecddcc0f5f93ade9b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (823).jpg,leaf blast,d84376ee52e094c91ccd99af54875c50
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (587).jpg,sheath blight,4982d6db3619c6fc02f5ef75ff648c06
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (533).jpg,brown spot,feb8cd70b25b10e1c7d8cdb6d073093f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1068).jpg,neck blast,9a6f20a7c125396a23fbf89f1e046ee5
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (578).jpg,sheath blight,55b5cf09524b230f7ffb770dc4334f6b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (206).jpg,leaf blast,ed10d0acc8e3cb4e7f8bf4eb48b4c6f3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (6).jpg,bacterial leaf blight,27c24f29f5bd2baf4ab9cc08bcd740cf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (196).jpg,leaf scald,c0c3070b7f52057ce7e7896fd734c878
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1166).jpg,neck blast,43c5da7f5fe37916338c72cfe2b03b92
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1312).jpg,healthy,36437b5104675b6d229535ef3fc5dbc9
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (851).jpg,healthy,39e3688613e0f0b6851a135595c50231
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (925).jpg,leaf blast,74679590f6b6972528c8e4878e8e1d37
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (694).jpg,bacterial leaf blight,e704f5deb14032fb7c7b6a88ae72e871
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (236).jpg,brown spot,1bad6b937dc82193820ad78d62de43da
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (695).jpg,sheath blight,57939464325d55221727cbc6948cdedc
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (810).jpg,leaf scald,5c1e022552da503effa789ef377678a0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (887).jpg,healthy,1efbfd5aca9fbcd145156e8ae4e813d2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (189).jpg,narrow brown spot,0c2df823aa7bc0230d031bd4c03fa0f2
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (568).jpg,bacterial leaf blight,f620a43d160e04ff044f7e73944bf1b6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (923).jpg,narrow brown spot,aa48e84a5128ee45256e442eb3bad797
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (802).jpg,sheath blight,2646a1b2ae0b6e9e616bf5ff732f3dce
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (774).jpg,healthy,00cfc622eb3976365f63fcc020eb7d95
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (889).jpg,leaf blast,d153bb26d8975b55c0dd925e3f36fe3d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1431).jpg,healthy,f59fad27887c4e40ab0fde82d4aec89a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (971).jpg,rice hispa,78d79581bed0fe9c13f8cd3f7c215384
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (588).jpg,narrow brown spot,ad5d748c1ebbd2d99fa48fdf935d94a3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (963).jpg,rice hispa,8033edd62f44b8459d60d4b36961c63b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (316).jpg,leaf blast,d1bdacde5d48c0ebe4ad02306c2d214d
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/rice hispa/rice hispa (794).jpg,rice hispa,ded9a43601b235ee4a8e63a86ddff4c3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (203).jpg,leaf blast,8bd00ac0ec447e303f609befb976d892
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1497).jpg,neck blast,44c39afdfc2277ff9dc471d0acf46fd7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (922).jpg,leaf blast,dd83c5004b4237d5efd7ebbb1c92ff83
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1532).jpg,neck blast,23347bffab2a9601fc96eca6e2ace883
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (124).jpg,leaf blast,4e2e43b30efa168b6b5bf9069cb61fd1
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (793).jpg,bacterial leaf blight,e7e8753c1c26382c356e733ea2d3c41b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/brown spot/brown spot (605).jpg,brown spot,771b9531c42c4ef8068120666cfba71c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (687).jpg,healthy,40de56ebf79b5b37c040143fd475f506
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1124).jpg,bacterial leaf blight,0883c380252b33648172f22f7954ddad
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (261).jpg,healthy,6c0613776ecfbb267416cb0d02b9726f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1187).jpg,healthy,409a9aafb920e91fb20358938319a9a0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (818).jpg,tungro,29dbee287e5451d89ba50461ffdbd254
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (632).jpg,sheath blight,db19fb807c7e8f1979124ee19290e346
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (909).jpg,leaf scald,d9a4c3f105c728a208853df3b1c214a4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (231).jpg,narrow brown spot,aecf0982afac297707fdea47122234c0
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1551).jpg,neck blast,2ae55fbaade37130994a333ce35c3656
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (767).jpg,bacterial leaf blight,e7e5910832513cb5a5163718ecfb4213
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (104).jpg,bacterial leaf blight,481c10b5d3e82b69a56e2632d51a0310
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (638).jpg,narrow brown spot,8081ee64f1391db5bf90d34c8bdef209
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (812).jpg,sheath blight,0ee5968a2c1903d05aedc012580d328b
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (544).jpg,sheath blight,3e911e1af07a80a7db3d9359d9458f49
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (706).jpg,bacterial leaf blight,4e01a4fe696e3e1dde3e2db986f703fe
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (111).jpg,bacterial leaf blight,2609c5f268a792b92ef532e07b1d2a38
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (748).jpg,narrow brown spot,2f227b471e52835856c7b91e823b1697
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (785).jpg,healthy,13eea270d8565501275d3675d2484a89
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (1118).jpg,narrow brown spot,ca23e48b86e1deadcb12da18f0fddaf6
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (407).jpg,healthy,ba010d807f3ad0807fbe1b3ee4dcffa7
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/tungro/tungro (928).jpg,tungro,8e35dc07ce8ebd21697182e1b7bfca13
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (545).jpg,bacterial leaf blight,1f10ed1dc97d656eb8c20305c3fea419
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (568).jpg,leaf blast,df1812e16d9d02290872d356b954288f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (974).jpg,leaf blast,6712eda4015eade837cc30ac2b88a3ea
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/narrow brown spot/narrow brown spot (551).jpg,narrow brown spot,6f79b632790c6cfcc341b5b26e9fcb79
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (638).jpg,healthy,c1b21c721d090db8559d843a55630563
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (247).jpg,leaf blast,c8c8d31d0ac0066353eb179a00352bde
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1145).jpg,neck blast,e75a5cf85dcba7a3a60ac1c7ffe76836
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (839).jpg,sheath blight,58459d4da4fc1034059871f7a5d38100
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1412).jpg,neck blast,61216c0566d4f020f6db69f0f1b1d142
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (1527).jpg,neck blast,2e4aa9f450979a600b851a6d7bbe8b11
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/neck blast/neck blast (890).jpg,neck blast,a2a7cab2cfe081e6d360dd7f428215f4
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (260).jpg,sheath blight,1c6c87751df34ba2ff335a877346ef4c
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1285).jpg,healthy,85f1e57841dacc3555788abae27b6acf
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/healthy/healthy (1161).jpg,healthy,9858e922f6623fa4b721dc1592d6eee3
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (1099).jpg,bacterial leaf blight,8cb65cb05a858076c39f51f11f4a7682
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/bacterial leaf blight/bacterial leaf blight (866).jpg,bacterial leaf blight,00ef773113574a9157970a6c8bdff2a8
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (491).jpg,leaf blast,631a0a78640e2c6379f668dfe782e09a
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (150).jpg,leaf blast,f58a8d26a0d2e3f898db6f4174e2a76e
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf blast/leaf blast (658).jpg,leaf blast,74369e3da1e9f32feab4fd8191238143
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (179).jpg,leaf scald,d8511ad5f85f7f333c6c71e34b2b4a0f
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/sheath blight/sheath blight (481).jpg,sheath blight,d0ad836532a1217c4557f4c5c5e423ab
+/content/rice_leaf_dataset_10_class/extracted/rice leafs/train/leaf scald/leaf scald (209).jpg,leaf scald,59fca875d230902b3e45a8665b63f7da

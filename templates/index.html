@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Deteksi Penyakit Daun Padi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#2e7d32" stroke-width="1.5">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+            </div>
+            <h1>Sistem Deteksi Penyakit Daun Padi</h1>
+            <p class="subtitle">Berbasis ResNet50-SVM &mdash; Akurasi 96.48%</p>
+        </header>
+
+        <main>
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-content" id="uploadContent">
+                    <svg viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="#4caf50" stroke-width="1.5" class="upload-icon">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                    <p class="upload-text">Seret &amp; letakkan gambar daun padi di sini</p>
+                    <p class="upload-hint">atau klik untuk memilih file</p>
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                </div>
+                <div class="upload-preview hidden" id="uploadPreview">
+                    <img id="previewImage" alt="Preview">
+                    <button class="btn-change" id="btnChange">Ganti Gambar</button>
+                </div>
+            </div>
+
+            <button class="btn-detect" id="btnDetect" disabled>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                Deteksi Penyakit
+            </button>
+
+            <div class="loading hidden" id="loading">
+                <div class="spinner"></div>
+                <p>Menganalisis gambar...</p>
+            </div>
+
+            <div class="result hidden" id="result">
+                <div class="result-header">
+                    <h2>Hasil Deteksi</h2>
+                    <span class="confidence-badge" id="confidenceBadge"></span>
+                </div>
+                <div class="result-disease" id="diseaseName"></div>
+                <div class="result-description" id="diseaseDesc"></div>
+
+                <div class="probabilities">
+                    <h3>Tingkat Keyakinan Per Kelas</h3>
+                    <div id="probabilityBars"></div>
+                </div>
+            </div>
+
+            <div class="error hidden" id="error">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#d32f2f" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="15" y1="9" x2="9" y2="15"/>
+                    <line x1="9" y1="9" x2="15" y2="15"/>
+                </svg>
+                <span id="errorMessage"></span>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sistem Deteksi Penyakit Daun Padi</p>
+        </footer>
+    </div>
+
+    <script>
+        const uploadArea = document.getElementById('uploadArea');
+        const uploadContent = document.getElementById('uploadContent');
+        const uploadPreview = document.getElementById('uploadPreview');
+        const previewImage = document.getElementById('previewImage');
+        const fileInput = document.getElementById('fileInput');
+        const btnDetect = document.getElementById('btnDetect');
+        const btnChange = document.getElementById('btnChange');
+        const loading = document.getElementById('loading');
+        const result = document.getElementById('result');
+        const error = document.getElementById('error');
+        const errorMessage = document.getElementById('errorMessage');
+        const diseaseName = document.getElementById('diseaseName');
+        const diseaseDesc = document.getElementById('diseaseDesc');
+        const confidenceBadge = document.getElementById('confidenceBadge');
+        const probabilityBars = document.getElementById('probabilityBars');
+
+        const diseaseInfo = {
+            'bacterial leaf blight': {
+                desc: 'Penyakit hawar daun bakteri yang disebabkan oleh Xanthomonas oryzae pv. oryzae. Gejala berupa bercak berwarna abu-abu kehijauan yang melebar menjadi kuning pucat.',
+                icon: '🦠'
+            },
+            'brown spot': {
+                desc: 'Penyakit bercak coklat yang disebabkan oleh jamur Bipolaris oryzae. Bercak berbentuk oval berwarna coklat dengan tepi kuning.',
+                icon: '🟤'
+            },
+            'healthy': {
+                desc: 'Daun padi sehat tanpa tanda-tanda penyakit. Warna daun hijau segar merata tanpa bercak atau perubahan warna.',
+                icon: '✅'
+            },
+            'leaf blast': {
+                desc: 'Penyakit blas daun yang disebabkan oleh jamur Magnaporthe grisea. Gejala berupa bercak berbentuk belah ketupat dengan tepi coklat dan pusat abu-abu.',
+                icon: '🔥'
+            },
+            'leaf scald': {
+                desc: 'Penyakit luka bakar daun yang disebabkan oleh jamur Rhynchosporium oryzae. Daun mengering seperti terbakar dari ujung ke pangkal.',
+                icon: '🍂'
+            },
+            'narrow brown spot': {
+                desc: 'Penyakit bercak coklat sempit yang disebabkan oleh jamur Cercospora janseana. Bercak berbentuk garis coklat sempit memanjang.',
+                icon: '📏'
+            },
+            'neck blast': {
+                desc: 'Penyakit blas leher malai yang disebabkan oleh jamur Magnaporthe grisea. Menyerang bagian leher malai dan dapat menyebabkan patah.',
+                icon: '🌾'
+            },
+            'rice hispa': {
+                desc: 'Serangan hama hispa daun padi (Dicladispa armigera). Larva menggerek jaringan daun menyebabkan daun berwarna putih transparan.',
+                icon: '🐛'
+            },
+            'sheath blight': {
+                desc: 'Penyakit hawar pelepah yang disebabkan oleh jamur Rhizoctonia solani. Bercak berbentuk oval tidak beraturan pada pelepah daun.',
+                icon: '🧫'
+            },
+            'tungro': {
+                desc: 'Penyakit tungro yang disebabkan oleh virus yang ditularkan wereng hijau (Nephotettix virescens). Daun menguning-oranye dengan pertumbuhan terhambat.',
+                icon: '💛'
+            }
+        };
+
+        uploadArea.addEventListener('click', () => fileInput.click());
+
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            if (e.dataTransfer.files.length) {
+                handleFile(e.dataTransfer.files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files.length) {
+                handleFile(fileInput.files[0]);
+            }
+        });
+
+        btnChange.addEventListener('click', (e) => {
+            e.stopPropagation();
+            fileInput.click();
+        });
+
+        function handleFile(file) {
+            if (!file.type.startsWith('image/')) {
+                showError('Mohon pilih file gambar yang valid (JPG, PNG, dll).');
+                return;
+            }
+            hideError();
+            hideResult();
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                previewImage.src = e.target.result;
+                uploadContent.classList.add('hidden');
+                uploadPreview.classList.remove('hidden');
+                btnDetect.disabled = false;
+                btnDetect.dataset.file = file.name;
+            };
+            reader.readAsDataURL(file);
+            window._currentFile = file;
+        }
+
+        btnDetect.addEventListener('click', async () => {
+            if (!window._currentFile) return;
+
+            btnDetect.disabled = true;
+            btnDetect.classList.add('loading-state');
+            loading.classList.remove('hidden');
+            hideResult();
+            hideError();
+
+            const formData = new FormData();
+            formData.append('file', window._currentFile);
+
+            try {
+                const response = await fetch('/predict', { method: 'POST', body: formData });
+                const data = await response.json();
+
+                if (data.error) {
+                    showError(data.error);
+                    return;
+                }
+
+                showResult(data);
+            } catch (err) {
+                showError('Terjadi kesalahan koneksi. Silakan coba lagi.');
+            } finally {
+                loading.classList.add('hidden');
+                btnDetect.disabled = false;
+                btnDetect.classList.remove('loading-state');
+            }
+        });
+
+        function showResult(data) {
+            const name = data.prediction;
+            const conf = data.confidence;
+            const info = diseaseInfo[name] || { desc: '', icon: '🔬' };
+
+            diseaseName.innerHTML = `${info.icon} ${name}`;
+            diseaseDesc.textContent = info.desc;
+            confidenceBadge.textContent = `${conf}%`;
+            confidenceBadge.className = 'confidence-badge';
+            if (conf >= 90) confidenceBadge.classList.add('high');
+            else if (conf >= 70) confidenceBadge.classList.add('medium');
+            else confidenceBadge.classList.add('low');
+
+            probabilityBars.innerHTML = '';
+            const sorted = Object.entries(data.probabilities).sort((a, b) => b[1] - a[1]);
+            const maxProb = sorted[0][1];
+            const maxVal = Math.max(...sorted.map(([, v]) => v), 0.01);
+
+            sorted.forEach(([cls, prob]) => {
+                const pct = (prob * 100).toFixed(1);
+                const barWidth = (prob / maxVal) * 100;
+                const isMax = prob === maxProb;
+
+                const bar = document.createElement('div');
+                bar.className = 'prob-bar';
+                bar.innerHTML = `
+                    <span class="prob-label">${cls}</span>
+                    <div class="prob-track">
+                        <div class="prob-fill ${isMax ? 'max' : ''}" style="width:${barWidth}%"></div>
+                    </div>
+                    <span class="prob-value">${pct}%</span>
+                `;
+                probabilityBars.appendChild(bar);
+            });
+
+            result.classList.remove('hidden');
+            result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function showError(msg) {
+            errorMessage.textContent = msg;
+            error.classList.remove('hidden');
+        }
+
+        function hideError() {
+            error.classList.add('hidden');
+        }
+
+        function hideResult() {
+            result.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>

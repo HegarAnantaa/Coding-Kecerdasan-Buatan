@@ -1,0 +1,23 @@
+
+Berdasarkan hasil pengujian pada dataset Rice Leaf Disease 10 kelas,
+model dengan performa terbaik adalah ResNet50-SVM.
+
+Model tersebut memperoleh nilai:
+- Accuracy  : 0.9648
+- Precision : 0.9654
+- Recall    : 0.9648
+- F1-Score  : 0.9628
+
+Penelitian ini membandingkan enam pendekatan model, yaitu tiga model CNN
+berbasis transfer learning dan tiga model gabungan CNN-SVM. Model CNN
+yang digunakan adalah MobileNetV2, ResNet50, dan EfficientNetB0. Pada
+pendekatan CNN-SVM, CNN digunakan sebagai feature extractor, sedangkan
+SVM digunakan sebagai classifier akhir.
+
+Sebelum proses pelatihan, dataset dibersihkan dengan menghapus gambar
+duplikat berdasarkan nilai hash. Dataset kemudian dibagi menjadi tiga
+bagian, yaitu data latih, data validasi, dan data uji. Data validasi
+digunakan selama proses pelatihan untuk memilih model terbaik, sedangkan
+data uji hanya digunakan pada tahap evaluasi akhir. Dengan pembagian ini,
+hasil evaluasi menjadi lebih adil karena model tidak menggunakan data uji
+saat proses pelatihan maupun validasi.
